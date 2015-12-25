@@ -1,6 +1,6 @@
 ## INSTALLATION
 
-1. download CustomMarkerImage.jar from http://www.pcnmtutorials.com/pcnmtutorials/CustomMarkerImage.jar.
+1. download CustomMarkerImage.jar from http://www.pcnmtutorials.com/Android-Google-Maps-Apiv2.
 
 2. copy this jar file into /lib folder in your android application project directory.
 
